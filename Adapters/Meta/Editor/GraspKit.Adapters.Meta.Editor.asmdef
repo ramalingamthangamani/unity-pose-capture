@@ -1,0 +1,35 @@
+{
+    "name": "GraspKit.Adapters.Meta.Editor",
+    "rootNamespace": "GraspKit.Adapters.Meta.EditorTools",
+    "references": [
+        "GraspKit",
+        "GraspKit.Editor",
+        "GraspKit.Adapters.Meta",
+        "Oculus.Interaction"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "GRASPKIT_META_ISDK",
+        "GRASPKIT_META_CORE"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.meta.xr.sdk.interaction",
+            "expression": "",
+            "define": "GRASPKIT_META_ISDK"
+        },
+        {
+            "name": "com.meta.xr.sdk.core",
+            "expression": "",
+            "define": "GRASPKIT_META_CORE"
+        }
+    ],
+    "noEngineReferences": false
+}

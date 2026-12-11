@@ -1,0 +1,32 @@
+{
+    "name": "GraspKit.Adapters.Meta",
+    "rootNamespace": "GraspKit.Adapters.Meta",
+    "references": [
+        "GraspKit",
+        "Oculus.Interaction",
+        "Oculus.VR"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "GRASPKIT_META_ISDK",
+        "GRASPKIT_META_CORE"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.meta.xr.sdk.interaction",
+            "expression": "",
+            "define": "GRASPKIT_META_ISDK"
+        },
+        {
+            "name": "com.meta.xr.sdk.core",
+            "expression": "",
+            "define": "GRASPKIT_META_CORE"
+        }
+    ],
+    "noEngineReferences": false
+}

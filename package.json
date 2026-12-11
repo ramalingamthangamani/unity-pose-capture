@@ -1,0 +1,22 @@
+{
+  "name": "com.ram.grasp-kit",
+  "version": "1.0.0",
+  "displayName": "Grasp Kit",
+  "description": "In-headset hand pose & grasp capture and replay for Unity 6. Records wrist-relative tool placement and finger curl shapes once in VR, mirrors grasps across hands by mesh symmetry plane, and replays them across grab interactors. Runtime has zero SDK dependencies; optional Meta XR Interaction SDK adapter auto-enables when installed.",
+  "unity": "6000.0",
+  "keywords": [
+    "vr",
+    "xr",
+    "grasp",
+    "pose",
+    "pose-capture",
+    "hand-pose",
+    "interaction",
+    "meta"
+  ],
+  "author": {
+    "name": "Ram"
+  },
+  "dependencies": {},
+  "license": "MIT"
+}
