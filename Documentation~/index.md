@@ -1,5 +1,12 @@
 # Grasp Kit
 
+[![Unity 6](https://img.shields.io/badge/Unity-6000.0-000000?logo=unity&logoColor=white)](https://unity.com/releases/editor/archive)
+[![UPM](https://img.shields.io/badge/UPM-com.ram.grasp--kit-2563eb)](package.json)
+[![License: MIT](https://img.shields.io/badge/License-MIT-22c55e.svg)](LICENSE.md)
+[![GitHub release](https://img.shields.io/github/v/release/ramalingamthangamani/unity-pose-capture?label=release)](https://github.com/ramalingamthangamani/unity-pose-capture/releases)
+
+> **Pose Capture (Grasp Kit)** — record how a hand holds a tool inside VR, mirror the grasp across hands, and replay it on every grab interactor. Unity 6.
+
 **Record how a hand holds a tool, once, from inside the headset — and have every hand hold it
 that way from then on.** A recording is two things: where the tool sits in the hand, and how the
 fingers close round it.
@@ -12,7 +19,7 @@ framework, a UI package, the editor, or any project-specific code.
 Package Manager ▸ **Add package from git URL** (or **Add package from disk…** pointing at `package.json`), or add to `Packages/manifest.json`:
 
 ```json
-"com.ram.grasp-kit": "https://github.com/ramalingamthangamani/Grasp-Kit.git#v1.0.0"
+"com.ram.grasp-kit": "https://github.com/ramalingamthangamani/unity-pose-capture.git#v1.0.0"
 ```
 
 You can also copy the package folder into `Assets/` or export a `.unitypackage` via **Tools ▸ Grasp Kit ▸ Export Package…**.
@@ -251,3 +258,32 @@ Delete `Adapters/Meta/` and write two things:
 | `GraspKit.Adapters.Meta` | `GraspKit`, `Oculus.Interaction`, `Oculus.VR` | compiled only when both Meta packages are present |
 | `GraspKit.Adapters.Meta.Editor` | the three above | same, Editor only |
 | `GraspKit.Tests` | `GraspKit`, `GraspKit.Editor` | Editor only, `UNITY_INCLUDE_TESTS` |
+
+---
+
+## Requirements
+
+- Unity **6000.0** (Unity 6) or newer
+- An XR rig that renders hands
+- Meta XR Interaction SDK is optional - only the included adapter needs it
+
+## Documentation
+
+- [Documentation~/index.md](Documentation~/index.md) - full package guide
+- [CHANGELOG.md](CHANGELOG.md) - release history
+- [LICENSE.md](LICENSE.md) - MIT license
+
+## Contributing
+
+Issues and pull requests are welcome. For larger changes, please open an issue first so the approach can be discussed.
+
+## Contributors
+
+Built and maintained with:
+
+- [Charan B](https://github.com/Charanbtech)
+- [Prabakaran R](https://github.com/praba-gits)
+
+## License
+
+MIT License — Copyright (c) 2026 VR Knee Surgery. See [LICENSE.md](LICENSE.md).
